@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aqsa Nawab | Full Stack Web Developer</title>
+  <meta name="description" content="Portfolio of Aqsa Nawab, full stack web developer and BSCS student, building responsive websites and web apps.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aqsa Nawab | Full Stack Web Developer">
+  <meta property="og:description" content="Portfolio: responsive sites, a task dashboard and an e-commerce build.">
+  <meta property="og:url" content="https://aqsa-nawab.netlify.app/">
+  <meta property="og:image" content="https://aqsa-nawab.netlify.app/preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="animations.css">
+  <script src="projects.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#home" aria-label="Aqsa Nawab, home">
+        <span class="logo-mark" aria-hidden="true">AN</span>
+        <span>Aqsa Nawab</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Toggle menu</span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav id="primary-nav" class="nav" aria-label="Primary">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a class="nav-cta" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="badge"><span class="dot" aria-hidden="true"></span> Open to learning &amp; collaboration</p>
+          <h1>Hi, I'm <span class="gradient-text">Aqsa Nawab</span>.<br>I build things for the web.</h1>
+          <p class="lead">
+            Full stack web developer and BSCS student. I turn ideas into clean, fast and
+            responsive interfaces, and the back ends that power them.
+          </p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#projects">View my work</a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          </div>
+        </div>
+
+        <aside class="profile-card" aria-label="Profile summary">
+          <img class="avatar" src="profile.jpeg" alt="Portrait of Aqsa Nawab" width="120" height="120">
+          <h2 class="profile-name">Aqsa Nawab</h2>
+          <p class="profile-role">Full Stack Web Developer</p>
+          <ul class="profile-facts">
+            <li><span class="fact-label">Location</span> Islamabad, Pakistan</li>
+            <li><span class="fact-label">Work</span> Zeedev Innovations</li>
+            <li><span class="fact-label">Study</span> BSCS, AIOU</li>
+            <li><span class="fact-label">Interests</span> AI &amp; cybersecurity</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container narrow">
+        <p class="kicker">About me</p>
+        <h2>Curious, hands-on and always building.</h2>
+        <p>
+          I'm a full stack web developer who enjoys turning ideas into clean, responsive
+          interfaces and the back ends that power them. I work with HTML, CSS, JavaScript,
+          Python and MySQL, design in Figma, and I'm sharpening my skills through a full
+          stack development internship with Progree.
+        </p>
+        <p>
+          Outside of code, I'm exploring AI and cybersecurity, because good software
+          should be smart and safe.
+        </p>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section alt">
+      <div class="container narrow">
+        <p class="kicker">Journey</p>
+        <h2>Experience &amp; education</h2>
+
+        <ol class="timeline">
+          <li class="timeline-item c-indigo">
+            <span class="timeline-tag">Internship</span>
+            <h3>Full Stack Development Intern</h3>
+            <p class="meta">Progree</p>
+            <p>Building a responsive portfolio, a CRUD task dashboard and a secure e-commerce app with authentication and payments.</p>
+          </li>
+          <li class="timeline-item c-teal">
+            <span class="timeline-tag">Work</span>
+            <h3>Full Stack Web Developer</h3>
+            <p class="meta">Zeedev Innovations</p>
+            <p>Building and maintaining web applications across front end and back end, from responsive interfaces to databases.</p>
+          </li>
+          <li class="timeline-item c-amber">
+            <span class="timeline-tag">Education</span>
+            <h3>BSCS Student</h3>
+            <p class="meta">Allama Iqbal Open University · Face-to-face program</p>
+            <p>Studying computer science while building real projects alongside my degree.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="container">
+        <p class="kicker">Toolbox</p>
+        <h2>Skills</h2>
+        <div class="skill-grid">
+          <article class="card skill c-indigo">
+            <h3>Front end &amp; design</h3>
+            <ul class="chips">
+              <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Grid &amp; Flexbox</li><li>Responsive design</li><li>Figma</li>
+            </ul>
+          </article>
+          <article class="card skill c-teal">
+            <h3>Back end &amp; data</h3>
+            <ul class="chips">
+              <li>Python</li><li>MySQL</li><li>Node.js</li><li>Express</li><li>REST APIs</li><li>JWT auth</li>
+            </ul>
+          </article>
+          <article class="card skill c-amber">
+            <h3>Exploring</h3>
+            <ul class="chips">
+              <li>AI</li><li>Cybersecurity</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section alt">
+      <div class="container">
+        <p class="kicker">Portfolio</p>
+        <h2>Projects</h2>
+        <p class="section-intro">Things I've built, with more on the way.</p>
+
+        <!-- Cards are generated from projects.js -->
+        <div class="project-grid" id="project-grid"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="cta">
+          <h2>Let's work together</h2>
+          <p>Open to learning opportunities, internships and collaborations. Let's connect.</p>
+          <ul class="contact-list">
+            <li><a class="btn btn-light" href="https://www.linkedin.com/in/aqsa-nawab/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a class="btn btn-outline-light" href="https://github.com/AqsaNawab" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a class="btn btn-outline-light" href="mailto:aqsanawab09@gmail.com">Email</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year">2026</span> Aqsa Nawab. Built with HTML, CSS and JavaScript.</p>
+    </div>
+  </footer>
+</body>
+</html>
