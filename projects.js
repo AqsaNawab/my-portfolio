@@ -1,4 +1,3 @@
-// to add a project, copy one block below and edit it
 window.PROJECTS = [
   {
     id: "task-dashboard",
@@ -32,7 +31,7 @@ window.PROJECTS = [
     ],
     stack: ["Node.js", "JWT", "Stripe", "SQLite"],
     status: "wip",
-    github: "https://github.com/AqsaNawab/ecommerce-engine",
+    github: "",
     demo: "",
     screenshot: "",
     learned: "How authentication works end to end, why passwords must be hashed, and how payment flows hand control back to the server."
