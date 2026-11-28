@@ -8,9 +8,7 @@
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Aqsa Nawab | Full Stack Web Developer">
-  <meta property="og:description" content="Portfolio: responsive sites, a task dashboard and an e-commerce build.">
-  <meta property="og:url" content="https://aqsa-nawab.netlify.app/">
-  <meta property="og:image" content="https://aqsa-nawab.netlify.app/preview.png">
+  <meta property="og:description" content="Portfolio: a task dashboard and an e-commerce build.">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="stylesheet" href="style.css">
@@ -53,7 +51,25 @@
       <div class="container hero-grid">
         <div class="hero-text">
           <p class="badge"><span class="dot" aria-hidden="true"></span> Open to learning &amp; collaboration</p>
-          <h1>Hi, I'm <span class="gradient-text">Aqsa Nawab</span>.<br>I build things for the web.</h1>
+
+          <h1 class="split" aria-label="Hi, I'm Aqsa Nawab. I build things for the web.">
+            <span aria-hidden="true">
+              <span class="w" style="--i:0"><span>Hi,</span></span>
+              <span class="w" style="--i:1"><span>I'm</span></span>
+              <span class="w" style="--i:2"><span><span class="gradient-text">Aqsa Nawab</span>.</span></span><br>
+              <span class="w" style="--i:3"><span>I</span></span>
+              <span class="w" style="--i:4"><span>build</span></span>
+              <span class="w" style="--i:5"><span>things</span></span>
+              <span class="w" style="--i:6"><span>for</span></span>
+              <span class="w" style="--i:7"><span>the</span></span>
+              <span class="w" style="--i:8"><span>web.</span></span>
+            </span>
+          </h1>
+
+          <p class="typed-line">
+            <span class="sr-only">I'm a Full Stack Web Developer</span>
+            <span aria-hidden="true">I'm a <span id="typed" class="typed" data-words="Full Stack Web Developer|Front-End Developer|Python &amp; MySQL Developer|Lifelong Learner">Full Stack Web Developer</span><span class="caret"></span></span>
+          </p>
           <p class="lead">
             Full stack web developer and BSCS student. I turn ideas into clean, fast and
             responsive interfaces, and the back ends that power them.
@@ -75,6 +91,16 @@
             <li><span class="fact-label">Interests</span> AI &amp; cybersecurity</li>
           </ul>
         </aside>
+      </div>
+    </section>
+
+    <!-- SKILLS TICKER -->
+    <section class="marquee" aria-label="Technologies I work with">
+      <div class="marquee-track">
+        <ul class="marquee-list">
+          <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Python</li><li>MySQL</li><li>Node.js</li>
+          <li>Express</li><li>REST APIs</li><li>JWT auth</li><li>Figma</li><li>AI</li><li>Cybersecurity</li>
+        </ul>
       </div>
     </section>
 
@@ -158,10 +184,11 @@
       <div class="container">
         <p class="kicker">Portfolio</p>
         <h2>Projects</h2>
-        <p class="section-intro">Things I've built, with more on the way.</p>
+        <p class="section-intro">Click a project to see how it works, what it's built with and what I learned.</p>
 
-        <!-- Cards are generated from projects.js -->
+        <!-- filled in by projects.js -->
         <div class="project-grid" id="project-grid"></div>
+        <noscript><p>Turn on JavaScript to see my projects, or visit my <a href="https://github.com/AqsaNawab">GitHub</a>.</p></noscript>
       </div>
     </section>
 
@@ -172,7 +199,7 @@
           <h2>Let's work together</h2>
           <p>Open to learning opportunities, internships and collaborations. Let's connect.</p>
           <ul class="contact-list">
-            <li><a class="btn btn-light" href="https://www.linkedin.com/in/aqsa-nawab/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a class="btn btn-light" href="https://www.linkedin.com/in/aqsa-nawab" target="_blank" rel="noopener">LinkedIn</a></li>
             <li><a class="btn btn-outline-light" href="https://github.com/AqsaNawab" target="_blank" rel="noopener">GitHub</a></li>
             <li><a class="btn btn-outline-light" href="mailto:aqsanawab09@gmail.com">Email</a></li>
           </ul>
