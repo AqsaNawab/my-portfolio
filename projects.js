@@ -35,7 +35,7 @@ window.PROJECTS = [
     status: "done",
     github: "https://github.com/AqsaNawab/shopverse",
     demo: "",
-    screenshot: "",
+    screenshot: "shopverse.png",
     learned: "How authentication works end to end, why passwords are hashed, and how to change stock safely after a payment."
   }
 ];
