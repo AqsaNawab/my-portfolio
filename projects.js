@@ -1,21 +1,23 @@
 window.PROJECTS = [
   {
-    id: "task-dashboard",
-    title: "Task dashboard",
-    summary: "A full stack CRUD app: create, read, update and delete tasks through an async frontend talking to a REST API.",
-    overview: "A task manager with a JavaScript frontend that talks to a Node.js and Express API. Every change is saved to a database, so tasks are still there after a refresh.",
+    id: "planify",
+    title: "Planify",
+    summary: "A full stack task dashboard: create, read, update and delete tasks through an async frontend, a REST API and a MySQL database.",
+    overview: "A task manager with a JavaScript frontend that talks to a Node.js and Express API. Every change is saved in a MySQL database, so tasks are still there after a refresh. Tasks sit on a board with To do, In progress and Done columns, and cards can be dragged between them.",
     features: [
       "Create, read, update and delete tasks",
+      "Drag and drop between To do, In progress and Done",
       "Asynchronous frontend using fetch with async/await",
       "REST API built with Node.js and Express",
-      "Tasks saved in a local database"
+      "Input validation, rate limiting and secure headers",
+      "Search, priority filter, due dates and an overdue marker"
     ],
-    stack: ["JavaScript", "Node.js", "Express", "SQLite"],
-    status: "wip",
-    github: "",
+    stack: ["JavaScript", "Node.js", "Express", "MySQL"],
+    status: "done",
+    github: "https://github.com/AqsaNawab/planify",
     demo: "",
     screenshot: "",
-    learned: "How a frontend and a backend talk to each other over HTTP, and how to keep the interface in sync with the database."
+    learned: "How a frontend, an API and a database work together, and why input has to be validated on the server."
   },
   {
     id: "ecommerce-engine",
