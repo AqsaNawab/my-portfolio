@@ -20,22 +20,22 @@ window.PROJECTS = [
     learned: "How a frontend, an API and a database work together, and why input has to be validated on the server."
   },
   {
-    id: "ecommerce-engine",
-    title: "E-commerce engine",
-    summary: "An online store with JWT login, hashed passwords, a persistent cart and a Stripe sandbox checkout that updates inventory.",
-    overview: "A mini online store with secure user accounts. Shoppers register, log in, fill a cart that persists, and pay through a Stripe test checkout. After a successful payment the stock levels update automatically.",
+    id: "shopverse",
+    title: "Shopverse",
+    summary: "A secure online store with JWT login, hashed passwords, a saved cart and a test payment checkout that updates stock.",
+    overview: "A full stack mini store. Shoppers register and log in, fill a cart that is saved in the database, and pay through a test checkout. After a successful payment the order is recorded, the cart is cleared and stock levels drop automatically.",
     features: [
-      "Registration and login with JSON Web Tokens (JWT)",
-      "Passwords stored as hashes, never as plain text",
-      "Shopping cart that persists between visits",
-      "Stripe sandbox checkout",
-      "Inventory updates after each successful payment"
+      "Registration and login with JWT and bcrypt-hashed passwords",
+      "Cart saved in MySQL, so it survives logout",
+      "Test payment checkout, Stripe test mode supported",
+      "Stock reduced inside a database transaction after payment",
+      "Security headers, rate limiting and parameterised queries"
     ],
-    stack: ["Node.js", "JWT", "Stripe", "SQLite"],
-    status: "wip",
-    github: "",
+    stack: ["Node.js", "Express", "MySQL", "JWT", "Stripe"],
+    status: "done",
+    github: "https://github.com/AqsaNawab/shopverse",
     demo: "",
     screenshot: "",
-    learned: "How authentication works end to end, why passwords must be hashed, and how payment flows hand control back to the server."
+    learned: "How authentication works end to end, why passwords are hashed, and how to change stock safely after a payment."
   }
 ];
