@@ -16,7 +16,7 @@ window.PROJECTS = [
     status: "done",
     github: "https://github.com/AqsaNawab/planify",
     demo: "",
-    screenshot: "",
+    screenshot: "dashboard.png",
     learned: "How a frontend, an API and a database work together, and why input has to be validated on the server."
   },
   {
