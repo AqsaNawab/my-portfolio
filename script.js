@@ -1,7 +1,7 @@
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
 const CARD_COLORS = ['c-indigo', 'c-teal', 'c-amber'];
-const STATUS_LABEL = { live: 'Live', wip: 'In progress' };
+const STATUS_LABEL = { live: 'Live', done: 'Completed', wip: 'In progress' };
 
 function el(tag, className, text) {
   const node = document.createElement(tag);
@@ -12,7 +12,7 @@ function el(tag, className, text) {
 
 const pad = (n) => String(n).padStart(2, '0');
 const clamp = (n, lo, hi) => Math.min(hi, Math.max(lo, n));
-const statusKey = (p) => (p.status === 'live' ? 'live' : 'wip');
+const statusKey = (p) => (['live', 'done'].includes(p.status) ? p.status : 'wip');
 const isUrl = (url) => /^https?:\/\//i.test(url || '');
 const pageUrl = (p) => 'project.html?id=' + encodeURIComponent(p.id);
 
